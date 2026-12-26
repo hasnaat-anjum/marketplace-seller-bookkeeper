@@ -1,0 +1,55 @@
+date,type,channel,category,amount,sku,qty,description
+2026-01-08,expense,other,packaging,42.00,,0,Boxes and bubble mailers
+2026-01-15,sale,ebay,sales,64.99,VINTAGE-DENIM-JACKET,1,VINTAGE-DENIM-JACKET sale
+2026-01-15,expense,ebay,cogs,12.00,VINTAGE-DENIM-JACKET,1,COGS (FIFO) VINTAGE-DENIM-JACKET x1
+2026-01-15,fee,ebay,platform_fees,8.91,VINTAGE-DENIM-JACKET,0,Platform fee VINTAGE-DENIM-JACKET
+2026-01-15,shipping,ebay,shipping,9.50,VINTAGE-DENIM-JACKET,0,Shipping label VINTAGE-DENIM-JACKET
+2026-01-28,sale,etsy,sales,78.00,CERAMIC-VASE,2,CERAMIC-VASE sale
+2026-01-28,expense,etsy,cogs,12.00,CERAMIC-VASE,2,COGS (FIFO) CERAMIC-VASE x2
+2026-01-28,fee,etsy,platform_fees,7.41,CERAMIC-VASE,0,Platform fee CERAMIC-VASE
+2026-01-28,shipping,etsy,shipping,11.00,CERAMIC-VASE,0,Shipping label CERAMIC-VASE
+2026-02-03,expense,other,software,19.99,,0,Listing tool subscription
+2026-02-10,sale,ebay,sales,149.99,RETRO-GAME-CONSOLE,1,RETRO-GAME-CONSOLE sale
+2026-02-10,expense,ebay,cogs,45.00,RETRO-GAME-CONSOLE,1,COGS (FIFO) RETRO-GAME-CONSOLE x1
+2026-02-10,fee,ebay,platform_fees,20.12,RETRO-GAME-CONSOLE,0,Platform fee RETRO-GAME-CONSOLE
+2026-02-10,shipping,ebay,shipping,14.00,RETRO-GAME-CONSOLE,0,Shipping label RETRO-GAME-CONSOLE
+2026-02-22,sale,ebay,sales,49.95,PHONE-CASE-BULK,5,PHONE-CASE-BULK sale
+2026-02-22,expense,ebay,cogs,7.50,PHONE-CASE-BULK,5,COGS (FIFO) PHONE-CASE-BULK x5
+2026-02-22,fee,ebay,platform_fees,6.92,PHONE-CASE-BULK,0,Platform fee PHONE-CASE-BULK
+2026-02-22,shipping,ebay,shipping,6.50,PHONE-CASE-BULK,0,Shipping label PHONE-CASE-BULK
+2026-03-08,sale,ebay,sales,124.98,VINTAGE-DENIM-JACKET,2,VINTAGE-DENIM-JACKET sale
+2026-03-08,expense,ebay,cogs,24.00,VINTAGE-DENIM-JACKET,2,COGS (FIFO) VINTAGE-DENIM-JACKET x2
+2026-03-08,fee,ebay,platform_fees,16.87,VINTAGE-DENIM-JACKET,0,Platform fee VINTAGE-DENIM-JACKET
+2026-03-08,shipping,ebay,shipping,15.00,VINTAGE-DENIM-JACKET,0,Shipping label VINTAGE-DENIM-JACKET
+2026-03-15,expense,other,promoted_listings,35.00,,0,eBay Promoted Listings
+2026-03-19,sale,etsy,sales,117.00,CERAMIC-VASE,3,CERAMIC-VASE sale
+2026-03-19,expense,etsy,cogs,18.00,CERAMIC-VASE,3,COGS (FIFO) CERAMIC-VASE x3
+2026-03-19,fee,etsy,platform_fees,11.12,CERAMIC-VASE,0,Platform fee CERAMIC-VASE
+2026-03-19,shipping,etsy,shipping,13.00,CERAMIC-VASE,0,Shipping label CERAMIC-VASE
+2026-03-25,refund,etsy,refunds,39.00,CERAMIC-VASE,0,Vase arrived cracked
+2026-04-04,sale,ebay,sales,139.99,RETRO-GAME-CONSOLE,1,RETRO-GAME-CONSOLE sale
+2026-04-04,expense,ebay,cogs,45.00,RETRO-GAME-CONSOLE,1,COGS (FIFO) RETRO-GAME-CONSOLE x1
+2026-04-04,fee,ebay,platform_fees,18.82,RETRO-GAME-CONSOLE,0,Platform fee RETRO-GAME-CONSOLE
+2026-04-04,shipping,ebay,shipping,14.00,RETRO-GAME-CONSOLE,0,Shipping label RETRO-GAME-CONSOLE
+2026-04-09,expense,other,storage,75.00,,0,Storage unit (April)
+2026-04-18,sale,facebook,sales,55.00,VINTAGE-DENIM-JACKET,1,VINTAGE-DENIM-JACKET sale
+2026-04-18,expense,facebook,cogs,12.00,VINTAGE-DENIM-JACKET,1,COGS (FIFO) VINTAGE-DENIM-JACKET x1
+2026-05-02,expense,other,supplies,26.00,,0,"Tape, labels, scale batteries"
+2026-05-06,sale,ebay,sales,79.92,PHONE-CASE-BULK,8,PHONE-CASE-BULK sale
+2026-05-06,expense,ebay,cogs,12.00,PHONE-CASE-BULK,8,COGS (FIFO) PHONE-CASE-BULK x8
+2026-05-06,fee,ebay,platform_fees,10.89,PHONE-CASE-BULK,0,Platform fee PHONE-CASE-BULK
+2026-05-06,shipping,ebay,shipping,8.00,PHONE-CASE-BULK,0,Shipping label PHONE-CASE-BULK
+2026-05-21,sale,etsy,sales,82.00,CERAMIC-VASE,2,CERAMIC-VASE sale
+2026-05-21,expense,etsy,cogs,12.00,CERAMIC-VASE,2,COGS (FIFO) CERAMIC-VASE x2
+2026-05-21,fee,etsy,platform_fees,7.79,CERAMIC-VASE,0,Platform fee CERAMIC-VASE
+2026-05-21,shipping,etsy,shipping,11.00,CERAMIC-VASE,0,Shipping label CERAMIC-VASE
+2026-06-02,expense,other,software,19.99,,0,Listing tool subscription
+2026-06-11,sale,ebay,sales,59.99,VINTAGE-DENIM-JACKET,1,VINTAGE-DENIM-JACKET sale
+2026-06-11,expense,ebay,cogs,18.00,VINTAGE-DENIM-JACKET,1,COGS (FIFO) VINTAGE-DENIM-JACKET x1
+2026-06-11,fee,ebay,platform_fees,8.25,VINTAGE-DENIM-JACKET,0,Platform fee VINTAGE-DENIM-JACKET
+2026-06-11,shipping,ebay,shipping,9.50,VINTAGE-DENIM-JACKET,0,Shipping label VINTAGE-DENIM-JACKET
+2026-06-25,sale,ebay,sales,159.99,RETRO-GAME-CONSOLE,1,RETRO-GAME-CONSOLE sale
+2026-06-25,expense,ebay,cogs,45.00,RETRO-GAME-CONSOLE,1,COGS (FIFO) RETRO-GAME-CONSOLE x1
+2026-06-25,fee,ebay,platform_fees,21.45,RETRO-GAME-CONSOLE,0,Platform fee RETRO-GAME-CONSOLE
+2026-06-25,shipping,ebay,shipping,14.50,RETRO-GAME-CONSOLE,0,Shipping label RETRO-GAME-CONSOLE
+2026-06-25,tax_collected,ebay,sales_tax,52.10,,0,Marketplace-collected sales tax (not income)

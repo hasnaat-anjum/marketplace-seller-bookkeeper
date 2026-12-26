@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+bookkeeper.json
+bookkeeper.json.bak
